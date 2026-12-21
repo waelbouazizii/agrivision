@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "AGRIVISION",
+    "slug": "agrivision",
+    "scheme": "agrivision",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E1711",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agrivision.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AGRIVISION utilise la caméra pour analyser les feuilles et détecter les maladies des plantes. / AGRIVISION uses the camera to scan leaves and detect plant diseases."
+      }
+    },
+    "android": {
+      "package": "com.agrivision.app",
+      "permissions": ["android.permission.CAMERA"],
+      "adaptiveIcon": {
+        "backgroundColor": "#0E1711",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-dev-client",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0E1711",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "resizeMode": "contain"
+        }
+      ],
+      "react-native-fast-tflite"
+    ]
+  }
+}
